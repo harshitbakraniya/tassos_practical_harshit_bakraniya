@@ -1,0 +1,11 @@
+body{
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.register-form{
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+}
